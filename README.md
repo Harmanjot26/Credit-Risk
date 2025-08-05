@@ -35,7 +35,7 @@ Understanding and managing credit exposure is central to modern financial system
 
 ## 📈 Sample Outputs
 
-> 📌 *Add screenshots here after running notebooks locally*
+> 
 
 - ROC Curve for Default Probability  
 - Expected Loss heatmap across risk tiers  
